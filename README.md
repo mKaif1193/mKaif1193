@@ -5,7 +5,7 @@ AI Engineer & Full Stack Developer
 ------------------------
 
 * 🌍  I'm based in Islamabad, PAK
-* 🖥️  See my portfolio at [MyPortfolio](http://mkaif.vercel.app/)
+* 🖥️  See my portfolio at [MyPortfolio](https://mkaif.vercel.app/)
 * ✉️  You can contact me at [muhammadkaif1193@gmail.com](mailto:muhammadkaif1193@gmail.com)
 * 🤝  I'm open to collaborating on interesting projects.
 
